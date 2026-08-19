@@ -1,0 +1,19 @@
+{
+  "name": "Interiorize with Juhi",
+  "short_name": "Interiorize",
+  "icons": [
+    {
+      "src": "/Interiorize_logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#F8F6F2",
+  "background_color": "#F8F6F2",
+  "display": "standalone"
+}
