@@ -101,7 +101,7 @@ export function Footer() {
             </span>
             <div className="text-xs text-white/70 flex flex-col gap-2 font-light">
               <p className="leading-relaxed">
-                Connect directly with Juhi for project consultations & 3D space planning.
+                Connect directly with Nishtha for project consultations & 3D space planning.
               </p>
               {SITE_BRAND.email && (
                 <motion.a
